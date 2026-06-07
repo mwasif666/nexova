@@ -1,0 +1,130 @@
+.header {
+  position: relative;
+  z-index: 10;
+  border-bottom: 0;
+  background: radial-gradient(circle at 28% 0%, rgba(128, 56, 248, 0.22), transparent 32%), #07070a;
+  padding: 30px 0 0;
+}
+
+.nav {
+  display: flex;
+  width: min(100% - 48px, 1376px);
+  margin: 0 auto;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  border-radius: 16px;
+  background: var(--white);
+  padding: 12px 14px 12px 18px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, 0.24);
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 0 auto;
+  padding: 4px 0;
+  text-decoration: none;
+}
+
+.logoImage {
+  width: 150px;
+  height: auto;
+}
+
+.navList {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  align-items: center;
+  gap: 36px;
+  list-style: none;
+}
+
+.navLink {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  border-radius: 999px;
+  color: var(--black);
+  font-size: 0.9rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  padding: 8px 0;
+  text-decoration: none;
+  transition:
+    background-color 160ms ease,
+    color 160ms ease;
+}
+
+.navLink:hover,
+.active {
+  background: transparent;
+  color: var(--primary-purple);
+}
+
+.ctaButton {
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  min-height: 56px;
+  padding: 14px 30px;
+  border-radius: 9px;
+  background: var(--black);
+  color: var(--white);
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: 0;
+  text-decoration: none;
+  transition:
+    background 160ms ease,
+    transform 120ms ease;
+}
+
+.ctaButton:hover {
+  background: var(--primary-purple);
+  transform: translateY(-1px);
+}
+
+@media (max-width: 1120px) {
+  .nav {
+    align-items: center;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .navList {
+    justify-content: center;
+    width: 100%;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 640px) {
+  .header {
+    padding-top: 18px;
+  }
+
+  .nav {
+    width: min(100% - 28px, 1376px);
+    border-radius: 14px;
+  }
+
+  .logoImage {
+    width: 142px;
+  }
+
+  .navList li {
+    flex: 1 1 calc(50% - 8px);
+  }
+
+  .navLink {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .ctaButton {
+    display: none;
+  }
+}

@@ -1,0 +1,32 @@
+.page {
+  width: min(100% - 32px, var(--container-width));
+  margin: 0 auto;
+  padding: 84px 0;
+}
+
+.content {
+  display: grid;
+  max-width: 760px;
+  gap: 20px;
+  border-radius: 28px;
+  background: var(--soft-bg);
+  padding: clamp(28px, 6vw, 56px);
+}
+
+.eyebrow {
+  color: var(--primary-purple);
+  font-size: 0.9rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.content h1 {
+  font-size: clamp(1.125rem, 3vw, 2rem);
+  line-height: 1;
+}
+
+.content p:last-child {
+  color: var(--text-gray);
+  font-size: 1.1rem;
+}

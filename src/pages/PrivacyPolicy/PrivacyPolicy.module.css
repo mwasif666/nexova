@@ -1,0 +1,48 @@
+.page {
+  background: #f4f4f6;
+  padding: 86px 16px 96px;
+}
+
+.content {
+  display: grid;
+  width: min(100%, 860px);
+  margin: 0 auto;
+  gap: 18px;
+  border: 1px solid var(--border-light);
+  border-radius: 8px;
+  background: var(--white);
+  padding: 42px;
+  box-shadow: var(--shadow-soft);
+}
+
+.eyebrow {
+  color: var(--primary-purple);
+  font-size: 0.88rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.content h1 {
+  color: var(--black);
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  font-weight: 900;
+  line-height: 1.05;
+}
+
+.content p {
+  color: var(--text-gray);
+  font-size: 1rem;
+  line-height: 1.7;
+}
+
+.content a {
+  color: var(--primary-purple);
+  font-weight: 900;
+}
+
+@media (max-width: 560px) {
+  .content {
+    padding: 28px;
+  }
+}

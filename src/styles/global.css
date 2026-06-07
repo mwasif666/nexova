@@ -1,0 +1,83 @@
+:root {
+  --primary-purple: #8038f8;
+  --dark-purple: #6f28e8;
+  --light-purple: #a56bff;
+  --white: #ffffff;
+  --black: #111111;
+  --soft-bg: #f7f4ff;
+  --light-gray: #f5f5f5;
+  --text-gray: #555555;
+  --font-family-base:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --container-width: 1120px;
+  --border-light: rgba(128, 56, 248, 0.14);
+  --shadow-soft: 0 22px 60px rgba(17, 17, 17, 0.08);
+  --shadow-purple: 0 28px 80px rgba(128, 56, 248, 0.24);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--white);
+  color: var(--black);
+  font-family: var(--font-family-base);
+  line-height: 1.5;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+}
+
+img,
+picture,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--black);
+  letter-spacing: 0;
+}
+
+p {
+  color: var(--text-gray);
+}
+
+#root {
+  min-height: 100vh;
+}
