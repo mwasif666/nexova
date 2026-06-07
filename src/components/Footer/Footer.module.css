@@ -2,7 +2,7 @@
   --footer-bottom-height: 86px;
   position: relative;
   overflow: hidden;
-  border-radius: 0 0 12px 12px;
+  border-radius: 0;
   background:
     radial-gradient(circle at 18% 22%, rgba(128, 56, 248, 0.12), transparent 18%),
     radial-gradient(circle at 78% 12%, rgba(255, 255, 255, 0.05), transparent 22%),
